@@ -1,5 +1,8 @@
 Must be finalized by SEG4910 week 2 – on your wiki
 ### Outline
+Our peer to peer residential services application will aim to put individuals and companies providing residential services in contact with home owners who need these services through an easily accessible, mobile application.
+
+Today, majority of residential services are contract based between a company or individual offering the service and the customer. This often limits larger companies from completing one-off services as the price demand is too high, while also limiting individuals and small companies as many potential customers have a contract with larger companies. Customers are also exposed to a minimal subset of all the different sellers who are offering the service. 
 
 ### Team members and their roles
 * Taewan Kang (Developer)
@@ -7,10 +10,6 @@ Must be finalized by SEG4910 week 2 – on your wiki
 * Anushka Paliwal (Project Manager)
 
 ### Objectives (benefit to customer, key things to accomplish, criteria for success)
-Our peer to peer residential services application will aim to put individuals and companies providing residential services in contact with home owners who need these services through an easily accessible, mobile application.
-
-Today, majority of residential services are contract based between a company or individual offering the service and the customer. This often limits larger companies from completing one-off services as the price demand is too high, while also limiting individuals and small companies as many potential customers have a contract with larger companies. Customers are also exposed to a minimal subset of all the different sellers who are offering the service. 
-
 Our application will take down these barriers between buyers and sellers by offering the users a simple UI from which they can select a seller. A user will be able to filter through sellers for a specific service, based off user rating, average price and proximity. Services can be a one time order, or a contracted order. For a one time order, the seller will come to the buyers residence and complete the service, after which the buyer can rate the service provided and leave a review on the sellers page (similar to a uber eats delivery). For a contracted order, a similar process will apply, however buyers can schedule sellers to deliver their service on multiple occasions for a discounted fee.
 
 ### Expected/anticipated architecture
@@ -23,6 +22,8 @@ There could potentially be a risk with safety of both sellers and users as the s
 Possible issues with insurance regarding snow removal
 
 ### Initial plans for first release, tool setup, etc.
-* Prototype of just UI
-* database, CI setup
-* some minimal QA setup (unit tests)
+Our first release will possibly include the following:
+* Prototype of simple UI
+* Back-end setup with MySQL through PHP
+* Some minimal QA setup such as unit tests
+* Initial version of Requirements Document
