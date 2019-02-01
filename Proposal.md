@@ -17,7 +17,7 @@ Our application will take down these barriers between buyers and sellers by offe
     We can have very simple diagram of our system architecture (indicate there's database (postgreSQL?), Web/Mobile (front-end), Back-end)
 
 ### Anticipated risks (engineering challenges, etc.)
-    We can put some possible platform issues maybe?
+There could potentially be a risk with safety of both sellers and users as the seller is most likely going into users' properties. A dangerous seller could possibly sabotage user's properties and endanger the user. On the other hand, a user could invite the seller and harm them. To overcome the safety issue, it is necessary to do a background check for both sellers and users. The application could ask them to propose their ID, credit card information, etc.
 
 ### Legal and social issues.
 Possible issues with insurance regarding snow removal
