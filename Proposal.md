@@ -1,4 +1,3 @@
-Must be finalized by SEG4910 week 2 – on your wiki
 ### Outline
 Our peer to peer residential services application will aim to put individuals and companies providing residential services in contact with home owners who need these services through an easily accessible, mobile application.
 
