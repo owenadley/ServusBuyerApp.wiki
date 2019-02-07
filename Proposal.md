@@ -18,7 +18,8 @@ Our application will take down these barriers between buyers and sellers by offe
 There could potentially be a risk with safety of both sellers and users as the seller is most likely going into users' properties. A dangerous seller could possibly sabotage user's properties and endanger the user. On the other hand, a user could invite the seller and harm them. To overcome the safety issue, it is necessary to do a background check for both sellers and users. The application could ask them to propose their ID, credit card information, etc.
 
 ### Legal and social issues.
-Possible issues with insurance regarding snow removal
+Issues with services that require certificates, such as plumbing, certain landscaping (possibly), electrical work.
+Issues with offering insurance packages to users to reduce customer concern and gain trust.
 
 ### Initial plans for first release, tool setup, etc.
 Our first release will possibly include the following:
